@@ -1,6 +1,6 @@
 Welcome to the RecipeRealizer wiki!
 
-This app was created by: Michael Hansen  
+Created by: Michael Hansen  
 Using: Android Studio V2.1.2 
 
 Email: mikiehansen@hotmail.com
