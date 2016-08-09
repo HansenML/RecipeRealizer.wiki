@@ -2,6 +2,7 @@ Welcome to the RecipeRealizer wiki!
 
 This app was created by: Michael Hansen  
 Using: Android Studio V2.1.2 
+
 Email: mikiehansen@hotmail.com
 
 Testing was largely performed using Android Studio emulators for a "Nexus 6" (API 23) and a "Nexus S" (API 19).
