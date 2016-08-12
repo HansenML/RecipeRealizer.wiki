@@ -13,4 +13,6 @@ The Recipe Realizer App is designed to help you store your recipes and (eventual
 
 To begin, you have a blank database and enter in a recipe. Once you have your recipe, you might wish to alter it, this is done by entering the changes and selecting the recipe ID to edit and the clicking "Edit Recipe". Should you wish to remove a recipe you simply enter an ID and click the "Remove Recipe" button. You can view your recipes by clicking the "View Recipes" button.
 
+The images branch of the repo is setup to start handling images from the android gallery. This is NOT a stable branch.
+
 
